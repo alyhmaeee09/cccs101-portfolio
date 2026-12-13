@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Aliyah Mae Dancalan | CCCS 101 E-Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">CCCS 101 Portfolio</a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+            <li><a href="domains.html">Domains</a></li>
+            <li><a href="reflections.html">Reflections</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content" class="container">
+
+    <h1>My Projects</h1>
+
+    <p>
+        This page showcases my academic projects, programming activities,
+        and other work throughout my learning journey in computing and
+        technology. Each project represents an opportunity to apply
+        concepts, develop problem-solving skills, and gain practical
+        experience.
+    </p>
+
+
+    <!-- ================================= -->
+    <!-- COMPUTATIONAL THINKING            -->
+    <!-- ================================= -->
+
+    <section id="computational-thinking" class="project-group">
+
+        <h2>Computational Thinking</h2>
+
+        <!-- PROBLEM SET 1 -->
+
+        <article class="card">
+
+            <h3>Municipal Water Tariff Billing</h3>
+
+            <p class="artifact-meta">
+                CCCS 101 Learning Task 2, Problem Set 1 |
+                Flowchart and Pseudocode |
+                Skills: nested selection, tiered rates, calculations
+            </p>
+
+            <p>
+                This project presents a municipal water billing system
+                that calculates a customer's bill based on water
+                consumption, applicable charges, and senior citizen
+                discount eligibility.
+            </p>
+
+            <h3>Flowchart</h3>
+
+            <figure>
+                <img
+                    src="assets/images/ps1-flowchart.jpg"
+                    alt="Flowchart of the municipal water tariff billing system showing water consumption input, tiered volumetric charge calculations, senior citizen discount evaluation, and final bill output."
+                >
+                <figcaption>
+                    Flowchart illustrating the municipal water tariff
+                    billing process.
+                </figcaption>
+            </figure>
+
+            <h3>Pseudocode</h3>
+
+            <pre><code>START
+INPUT customerName, consumption, isSenior
+
+IF consumption &lt;= 10 THEN
+    rate = 120
+ELSE IF consumption &lt;= 20 THEN
+    rate = 180
+ELSE IF consumption &lt;= 30 THEN
+    rate = 250
+ELSE
+    rate = 320
+END IF
+
+charge = consumption * rate
+
+IF isSenior = YES THEN
+    discount = charge * 0.20
+    total = charge - discount
+ELSE
+    discount = 0
+    total = charge
+END IF
+
+DISPLAY customerName, consumption, charge, discount, total
+END</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I developed a billing process that calculates water
+                charges based on consumption levels and checks whether
+                the customer qualifies for a senior citizen discount.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how nested selection statements handle
+                different consumption ranges and how conditional
+                logic can be used in calculations.
+            </p>
+
+        </article>
+
+
+        <!-- PROBLEM SET 2 -->
+
+        <article class="card">
+
+            <h3>CSPC Academic Standing and Latin Honors Eligibility Checker</h3>
+
+            <p class="artifact-meta">
+                CCCS 101 Learning Task 2, Problem Set 2 |
+                Flowchart and Pseudocode |
+                Skills: conditional statements, logical operators,
+                academic classification
+            </p>
+
+            <p>
+                This project evaluates a student's academic standing
+                using academic information and the specified
+                requirements for graduation and Latin honors eligibility.
+            </p>
+
+            <h3>Flowchart</h3>
+
+            <figure>
+                <img
+                    src="assets/images/ps2-flowchart.jpg"
+                    alt="Flowchart of the CSPC academic standing and Latin honors eligibility checker showing student information input, eligibility checks, academic classification, and final output."
+                >
+                <figcaption>
+                    Flowchart illustrating the evaluation of academic
+                    standing and Latin honors eligibility.
+                </figcaption>
+            </figure>
+
+            <h3>Pseudocode</h3>
+
+            <pre><code>START
+INPUT gwa, failedSubjects, hasMajorOffense
+
+IF failedSubjects = 0 AND hasMajorOffense = NO THEN
+    standing = "Good Standing"
+ELSE
+    standing = "Not in Good Standing"
+END IF
+
+IF gwa &lt;= 1.20 AND standing = "Good Standing" THEN
+    honor = "Summa Cum Laude"
+ELSE IF gwa &lt;= 1.45 AND standing = "Good Standing" THEN
+    honor = "Magna Cum Laude"
+ELSE IF gwa &lt;= 1.75 AND standing = "Good Standing" THEN
+    honor = "Cum Laude"
+ELSE
+    honor = "Not eligible for Latin honors"
+END IF
+
+DISPLAY standing, honor
+END</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I created a logical process for evaluating a student's
+                academic standing and checking eligibility for Latin
+                honors based on the given academic requirements.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how multiple conditions and logical operators
+                can be combined to evaluate information and determine
+                whether specific requirements are satisfied.
+            </p>
+
+        </article>
+
+
+        <!-- PROBLEM SET 3 -->
+
+        <article class="card">
+
+            <h3>Bicol River Flood Alert and Siren Escalation</h3>
+
+            <p class="artifact-meta">
+                CCCS 101 Learning Task 2, Problem Set 3 |
+                Flowchart and Pseudocode |
+                Skills: loops, accumulators, conditions,
+                maximum value tracking
+            </p>
+
+            <p>
+                This project presents a flood monitoring algorithm
+                that processes hourly water level readings. It
+                identifies the peak reading, calculates the average,
+                and classifies the readings according to flood
+                alert levels.
+            </p>
+
+            <h3>Flowchart</h3>
+
+            <figure>
+                <img
+                    src="assets/images/ps3-flowchart.jpg"
+                    alt="Flowchart of the Bicol River flood monitoring system showing 12 hourly water level readings, total and peak tracking, alert classification, critical hour counting, and final monitoring results."
+                >
+                <figcaption>
+                    Flowchart showing the 12-hour water level
+                    monitoring and flood alert process.
+                </figcaption>
+            </figure>
+
+            <h3>Pseudocode</h3>
+
+            <pre><code>START
+
+total = 0
+peak = 0
+criticalHours = 0
+
+FOR hour = 1 TO 12 DO
+    INPUT waterLevel
+
+    total = total + waterLevel
+
+    IF waterLevel &gt; peak THEN
+        peak = waterLevel
+    END IF
+
+    IF waterLevel &gt;= 10 THEN
+        level = "Critical"
+        criticalHours = criticalHours + 1
+    ELSE IF waterLevel &gt;= 7 THEN
+        level = "Warning"
+    ELSE
+        level = "Normal"
+    END IF
+
+    DISPLAY hour, waterLevel, level
+END FOR
+
+average = total / 12
+
+IF peak &gt;= 10 THEN
+    siren = "Level 3 - Evacuate"
+ELSE IF peak &gt;= 7 THEN
+    siren = "Level 2 - Prepare"
+ELSE
+    siren = "Level 1 - Monitor"
+END IF
+
+DISPLAY average, peak, criticalHours, siren
+END</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I designed a monitoring process that accepts 12 hourly
+                water level readings, calculates the total and average,
+                identifies the peak level, and classifies the readings
+                according to the corresponding flood alert levels.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how loops and accumulators process repeated
+                measurements and how conditional statements determine
+                the appropriate alert classification.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- SYSTEMS AND COMMAND LINE          -->
+    <!-- ================================= -->
+
+    <section id="systems-cli" class="project-group">
+
+        <h2>Systems and Command Line</h2>
+
+
+        <!-- BAON EXPENSE TRACKER -->
+
+        <article class="card">
+
+            <h3>Baon Expense Tracker</h3>
+
+            <p class="artifact-meta">
+                Fundamentals of Programming |
+                Python Console Application |
+                Skills: functions, loops, conditional statements,
+                CSV file handling, input validation
+            </p>
+
+            <p>
+                The Baon Expense Tracker is a Python-based application
+                designed to help users manage weekly budgets and
+                expenses. It includes features for adding budgets,
+                recording and deleting expenses, viewing spending
+                summaries by category, and monitoring remaining
+                balances.
+            </p>
+
+            <h3>Flowchart</h3>
+
+            <figure>
+                <img
+                    src="assets/images/baon_expense_tracker.png"
+                    alt="Flowchart of the Baon Expense Tracker showing CSV file loading, balance recalculation, an eight-option menu, weekly budget management, expense viewing and recording, overspending confirmation, expense deletion, category summaries, activity logs, and saving files upon exit."
+                >
+                <figcaption>
+                    Flowchart illustrating the main menu and the
+                    budget and expense management processes of the
+                    Baon Expense Tracker.
+                </figcaption>
+            </figure>
+
+            <h3>Pseudocode</h3>
+
+            <pre><code>BEGIN
+
+    LOAD "budgets.csv" AND "expenses.csv"
+
+    RECALCULATE ALL BUDGET BALANCES
+
+    LOG "APP_START"
+
+    REPEAT
+
+        DISPLAY MENU:
+            [1] VIEW WEEKLY BUDGETS
+            [2] ADD WEEKLY BUDGET
+            [3] VIEW EXPENSES
+            [4] ADD EXPENSE
+            [5] DELETE EXPENSE
+            [6] SPENDING SUMMARY BY CATEGORY
+            [7] VIEW ACTIVITY LOG
+            [8] EXIT
+
+        INPUT menu_choice
+
+        IF menu_choice = 1 THEN
+
+            DISPLAY ALL WEEKLY BUDGETS
+
+        ELSE IF menu_choice = 2 THEN
+
+            INPUT WEEKLY BUDGET DETAILS
+            SAVE NEW BUDGET TO "budgets.csv"
+            LOG "ADD_BUDGET"
+
+        ELSE IF menu_choice = 3 THEN
+
+            INPUT FILTER OPTION
+            DISPLAY EXPENSES BY ALL,
+                CATEGORY, OR BUDGET ID
+
+        ELSE IF menu_choice = 4 THEN
+
+            INPUT EXPENSE DETAILS
+
+            IF expense_amount &gt; remaining_balance THEN
+
+                DISPLAY "EXPENSE EXCEEDS REMAINING BALANCE"
+
+                INPUT confirm_overspend
+
+                IF confirm_overspend = YES THEN
+                    ADD EXPENSE
+                    RECALCULATE BALANCE
+                    SAVE CSV FILES
+                    LOG "ADD_EXPENSE"
+                END IF
+
+            ELSE
+
+                ADD EXPENSE
+                RECALCULATE BALANCE
+                SAVE CSV FILES
+                LOG "ADD_EXPENSE"
+
+            END IF
+
+        ELSE IF menu_choice = 5 THEN
+
+            INPUT expense_id
+            DISPLAY SELECTED EXPENSE
+            INPUT confirm_deletion
+
+            IF confirm_deletion = YES THEN
+                REMOVE EXPENSE
+                RECALCULATE BALANCE
+                SAVE CSV FILES
+                LOG "DELETE_EXPENSE"
+            END IF
+
+        ELSE IF menu_choice = 6 THEN
+
+            CALCULATE SPENDING TOTALS BY CATEGORY
+            DISPLAY CATEGORY SUMMARY
+
+        ELSE IF menu_choice = 7 THEN
+
+            READ "activity_log.txt"
+            DISPLAY ACTIVITY LOG
+
+        ELSE IF menu_choice = 8 THEN
+
+            SAVE CSV FILES
+            LOG "APP_EXIT"
+
+        ELSE
+
+            DISPLAY "INVALID MENU CHOICE"
+
+        END IF
+
+    UNTIL menu_choice = 8
+
+END</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I developed a Python console application that manages
+                weekly budgets and expense records. It allows users
+                to add budgets, record and delete expenses, view
+                spending summaries, and monitor remaining balances.
+                I also used CSV files for data storage and an activity
+                log to track important application operations.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how functions, loops, conditional statements,
+                input validation, and file handling work together
+                in a practical application. I also gained experience
+                organizing program operations and managing records
+                through a menu-driven interface.
+            </p>
+
+        </article>
+
+
+        <!-- COMMAND-LINE FILE ORGANIZER -->
+
+        <article class="card">
+
+            <h3>Command-Line File Organizer</h3>
+
+            <p class="artifact-meta">
+                Systems and Command Line Activity |
+                Shell Script and Python |
+                Skills: file systems, batch commands, path handling,
+                automation
+            </p>
+
+            <p>
+                This project is a small command-line tool that sorts
+                a messy Downloads folder into subfolders by file type.
+                It reads each file's extension, creates the target
+                folder if it does not exist, and moves the file with
+                a single command. I used a shell loop for quick runs
+                and a Python version for cases where I needed to log
+                every move.
+            </p>
+
+            <h3>Shell Script</h3>
+
+            <pre><code>#!/bin/bash
+# organize.sh - sort files in the current folder by extension
+for file in *.*; do
+    [ -f "$file" ] || continue
+    ext="${file##*.}"
+    mkdir -p "sorted/$ext"
+    mv "$file" "sorted/$ext/"
+    echo "Moved $file -&gt; sorted/$ext/"
+done</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I wrote a script that scans a directory, groups files
+                by extension, and moves them into matching subfolders.
+                I tested it on a backup copy of my Downloads folder
+                before running it on real files.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how the command line treats paths and how a
+                loop can automate a repetitive task that would take
+                far longer by hand. I also learned to test a script
+                on a copy first, because a wrong <code>mv</code> path
+                can move or overwrite files quickly.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- NETWORKING AND SECURITY           -->
+    <!-- ================================= -->
+
+    <section id="networking-security" class="project-group">
+
+        <h2>Networking and Security</h2>
+
+
+        <!-- HOME NETWORK MAP -->
+
+        <article class="card">
+
+            <h3>Home Network Map and IP Configuration</h3>
+
+            <p class="artifact-meta">
+                Networking Activity |
+                Network Diagram and Command-Line Output |
+                Skills: IP addressing, DHCP, router configuration,
+                network topology
+            </p>
+
+            <p>
+                This project documents the devices in my home network.
+                I listed every device, identified whether it used a
+                static or dynamic IP address, and drew a simple map
+                of how each device connects to the router. I also
+                captured the output of <code>ipconfig</code> to show
+                my own device's IP address, subnet mask, and default
+                gateway.
+            </p>
+
+            <figure>
+                <img
+                    src="assets/images/networking.png"
+                    alt="Diagram of a home network with one router connected to a laptop, two phones, a smart TV, and a printer, showing each device's IP address and connection type."
+                >
+                <figcaption>
+                    Diagram of my home network, including IP addresses
+                    and connection types.
+                </figcaption>
+            </figure>
+
+            <p>
+                <strong>What I did:</strong>
+                I mapped my home network, labeled each device with its
+                IP address, and checked which devices received their
+                address automatically from the router. I also noted
+                the router's default gateway address and the subnet
+                mask used on my devices.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned how devices on the same network share a
+                subnet, how DHCP assigns addresses automatically, and
+                why the default gateway matters for reaching the
+                internet. I also learned that a device with a wrong
+                gateway cannot reach anything outside the home network.
+            </p>
+
+        </article>
+
+
+        <!-- PASSWORD HYGIENE AND PHISHING -->
+
+        <article class="card">
+
+            <h3>Password Hygiene and Phishing Awareness Check</h3>
+
+            <p class="artifact-meta">
+                Cybersecurity Activity |
+                Checklist and Analysis |
+                Skills: password security, multi-factor authentication,
+                phishing recognition
+            </p>
+
+            <p>
+                This project is a short security audit of my own
+                accounts. I checked which accounts still used reused
+                passwords, enabled multi-factor authentication where
+                possible, and reviewed sample phishing emails to
+                practice spotting fake sender addresses, urgent
+                language, and suspicious links.
+            </p>
+
+            <h3>Security Checklist</h3>
+
+            <pre><code>Password Hygiene Checklist
+
+[ ] Every important account uses a unique password
+[ ] Passwords are stored in a password manager, not a notes app
+[ ] Multi-factor authentication is enabled on email and school accounts
+[ ] No password is shared in chats or screenshots
+
+Phishing Warning Signs
+
+- Sender address does not match the company name
+- Message creates panic or urgency ("your account will be deleted today")
+- Link text and real URL are different (hover to check)
+- Asks for a password, OTP, or payment by message</code></pre>
+
+            <p>
+                <strong>What I did:</strong>
+                I audited my own accounts against a password hygiene
+                checklist, turned on multi-factor authentication where
+                available, and reviewed sample phishing messages to
+                identify common warning signs.
+            </p>
+
+            <p>
+                <strong>What I learned:</strong>
+                I learned that reused passwords turn one leaked account
+                into many, and that multi-factor authentication blocks
+                most attacks even when a password is stolen. I also
+                learned that phishing usually relies on urgency, so
+                slowing down and checking the real link prevents most
+                mistakes.
+            </p>
+
+        </article>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+    <p>
+        &copy; 2026 Aliyah Mae Dancalan |
+        Camarines Sur Polytechnic Colleges,
+        Nabua, Camarines Sur.
+    </p>
+</footer>
+
+</body>
+</html>
+
+       
