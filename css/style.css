@@ -166,7 +166,7 @@ img {
     gap: 2rem;
     margin-bottom: 2.5rem;
     background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
+    border: 3px solid var(--color-border);
     border-radius: var(--radius);
     padding: 1.75rem;
 }
@@ -176,6 +176,7 @@ img {
     max-width: 100%;
     flex-shrink: 0;
     border-radius: var(--radius);
+    border: 2px solid var(--color-primary)
 }
 
 .profile-text {
@@ -192,6 +193,7 @@ img {
 .profile-text p {
     margin-bottom: 1.25rem;
     color: var(--color-text);
+    font-family:monospace;
 }
 
 dl {
@@ -209,6 +211,7 @@ dt {
 
 dd {
     color: var(--color-muted);
+    font-family:monospace;
 }
 
 /* 9. Flexbox Grid Cards */
